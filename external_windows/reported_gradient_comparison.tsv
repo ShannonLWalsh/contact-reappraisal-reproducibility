@@ -1,0 +1,6 @@
+study	scale	scoring	model	reference_gradient	reported_windows_gradient	absolute_difference	within_original_tolerance	windows_status
+civilian groups	Y	archived	metric	0.000222523255	0.000222064751	4.5850400000002037e-07	True	converged True; boundary False (reported)
+civilian groups	E	archived	metric	0.000195272084	0.000195272083	1.0000000231092515e-12	True	converged True; boundary False (reported)
+civilian groups	Y	harmonized	configural	0.000128651015	0.000128650773	2.419999999816926e-10	True	converged True; boundary False (reported)
+civilian groups	Y	archived	configural	0.000128651015	0.000128650773	2.419999999816926e-10	True	converged True; boundary False (reported)
+3	E	archived	single	6.88780641e-05	6.8878064e-05	9.999999146890343e-14	True	converged True; boundary False (reported)

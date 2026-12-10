@@ -1,0 +1,34 @@
+table	claim	regenerated_display	match
+Table 1	A1_inferred, study 1	70.306	True
+Table 1	A1_inferred, study 2	143.970	True
+Table 1	A2_free_cov, study 1	.253	True
+Table 1	A2_free_cov, study 2	1.352	True
+Table 1	same_df_alternative, study 1	13.310	True
+Table 1	same_df_alternative, study 2	3.295	True
+Table 1	reduced, study 1	.017	True
+Table 1	reduced, study 2	1.267	True
+Table 2	total, study 1	−.130 [−.275, .023]	True
+Table 2	total, study 2	−.090 [−.205, .028]	True
+Table 2	direct, study 1	.039 [−.113, .198]	True
+Table 2	direct, study 2	−.069 [−.183, .049]	True
+Table 2	contact>HS>RMA>Y, study 1	−.041 [−.082, −.013]	True
+Table 2	contact>HS>RMA>Y, study 2	−.035 [−.064, −.013]	True
+Table 2	contact>HS>Y, study 1	−.062 [−.137, −.002]	True
+Table 2	contact>HS>Y, study 2	.041 [.006, .089]	True
+Table 2	contact>BS>RMA>Y, study 1	−.002 [−.013, .006]	True
+Table 2	contact>BS>RMA>Y, study 2	−.002 [−.008, .002]	True
+Table 2	contact>BS>Y, study 1	.009 [−.020, .045]	True
+Table 2	contact>BS>Y, study 2	−.002 [−.018, .010]	True
+Table 2	contact>RMA>Y, study 1	−.073 [−.139, −.023]	True
+Table 2	contact>RMA>Y, study 2	−.024 [−.061, .010]	True
+Table 2	indirect_total, study 1	−.169 [−.260, −.091]	True
+Table 2	indirect_total, study 2	−.021 [−.067, .023]	True
+Table 3	beta_Q, study 1	.034	True
+Table 3	beta_V, study 1	.195 [.028, .360]	True
+Table 3	beta_V_minus_Q, study 1	.161 [−.055, .399]	True
+Table 3	beta_Q, study 2	.094	True
+Table 3	beta_V, study 2	.319 [.218, .412]	True
+Table 3	beta_V_minus_Q, study 2	.225 [.054, .390]	True
+Table 3	beta_Q, study 3	−.006	True
+Table 3	beta_V, study 3	.241 [.112, .371]	True
+Table 3	beta_V_minus_Q, study 3	.247 [.055, .436]	True

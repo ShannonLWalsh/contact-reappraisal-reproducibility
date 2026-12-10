@@ -1,0 +1,31 @@
+table	study	contact_target	page	sample	N	contact_measure	attitude_outcome	r_printed	asterisk_printed	notes
+I	1	managers	1293	all	101	number	WAMS	0.12	0	visual primary source transcription; one extractor
+I	1	managers	1293	all	101	number	overall assessment of women managers	0.12	0	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	number	WAMS	0.27	1	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	number	overall assessment of women managers	0.19	0	visual primary source transcription; one extractor
+I	1	managers	1293	all	101	frequency	WAMS	-0.08	0	visual primary source transcription; one extractor
+I	1	managers	1293	all	101	frequency	overall assessment of women managers	-0.02	0	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	frequency	WAMS	0.03	0	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	frequency	overall assessment of women managers	0.01	0	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	satisfaction	WAMS	0.44	1	visual primary source transcription; one extractor
+I	1	managers	1293	at least one contact	72	satisfaction	overall assessment of women managers	0.32	1	visual primary source transcription; one extractor
+II	2	managers	1295	all	99	number	WAMS	0.13	0	visual primary source transcription; one extractor
+II	2	managers	1295	all	99	number	overall assessment of women managers	0.25	1	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	number	WAMS	0.16	0	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	number	overall assessment of women managers	0.34	1	visual primary source transcription; one extractor
+II	2	managers	1295	all	99	frequency	WAMS	-0.03	0	visual primary source transcription; one extractor
+II	2	managers	1295	all	99	frequency	overall assessment of women managers	-0.05	0	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	frequency	WAMS	0.02	0	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	frequency	overall assessment of women managers	0.15	0	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	satisfaction	WAMS	0.28	1	visual primary source transcription; one extractor
+II	2	managers	1295	at least one contact	67	satisfaction	overall assessment of women managers	0.35	1	visual primary source transcription; one extractor
+III	2	clerks	1296	all	99	number	WAMS	0.15	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	all	99	number	overall assessment of women managers	0.22	1	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	number	WAMS	0.14	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	number	overall assessment of women managers	0.2	1	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	all	99	frequency	WAMS	0.01	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	all	99	frequency	overall assessment of women managers	0.01	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	frequency	WAMS	0.02	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	frequency	overall assessment of women managers	-0.1	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	satisfaction	WAMS	0.17	0	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative
+III	2	clerks	1296	at least one contact	91	satisfaction	overall assessment of women managers	0.23	1	Table III caption inconsistent with row labels/narrative; .20* conflicts with narrative

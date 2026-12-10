@@ -1,0 +1,11 @@
+reports	status	evidence	action
+C027; C028	probable partial overlap	same 2014 Norwegian North Brigade Second Battalion; C028 includes two additional battalions; eight-week room/squad exposure	cluster together pending participant linkage; do not count as independent replications
+C030; 2020 preprint	same report family	same authors/topic, final 2023 publication vs earlier version	use final results; earlier critique version-specific
+C045; 2018 working paper	same report family	accepted manuscript of same study	use accepted version; do not count working paper separately
+C044; repeated PDF	duplicate report	same title/DOI and advance pagination	one registry entry
+C041; C042	distinct reports; participant overlap not established	different study designs and Ns; C042 archive explicitly lists disclosure Table1–10	do not assume overlap or independence; compare recruitment dates and IDs if available
+C032; C034; C035	uncertain	related Italian women-manager literature; recruitment details not fully compared	verify samples before pooling
+C005; three HTML versions	duplicate report versions	same title/DOI; prior phase text check	one registry entry, two studies
+C018-S1b; C018-S2b	possible repeat participation	Study2b recruited from prior study volunteers (986 invited); identity linkage not available	do not assume all four Vázquez samples independent; no pooling
+C039-S3a/b; C039-S4	partial independence safeguard	Study4 explicitly excludes earlier Study3 workers; exact overlap 3a/3b not established	retain separate experiments; verify earlier exclusions
+C051-S3; later Droogendyk publications	no matched report verified	2025 gender contact review describes this as unpublished; related publications not established same gender sample	retain thesis as source; further sample checks before pooling

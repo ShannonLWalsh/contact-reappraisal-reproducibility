@@ -1,0 +1,3 @@
+study	n	min_eigenvalue	valid_rounding_draws	wishart_draws
+1	170	0.05051941	10000	20000
+2	280	0.042629764	10000	20000

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these analyses or materials, please cite this repository release and the original studies."
+title: "Contact with women, sexism and gender attitudes: reproducibility materials"
+type: software
+authors:
+  - family-names: Walsh
+    given-names: Shannon L.
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0009-7755-0223"
+version: "1.0.0"
+keywords:
+  - intergroup contact
+  - ambivalent sexism
+  - gender attitudes
+  - quantitative reappraisal
+  - computational reproducibility

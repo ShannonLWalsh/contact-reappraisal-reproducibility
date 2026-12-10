@@ -1,0 +1,7 @@
+study	restriction	partial_r	chi_square_analytic	chi_square_model_difference
+1	HS_BS_given_contact	0.5825267	70.052518	70.052518
+1	contact_Y_given_HS_BS_RMA	0.038708867	0.25341551	0.25341551
+1	contact_Y_given_HS_RMA	0.01011786	0.0173016	0.0173016
+2	HS_BS_given_contact	0.6326209	142.61764	142.61764
+2	contact_Y_given_HS_BS_RMA	-0.069536946	1.3523451	1.3523451
+2	contact_Y_given_HS_RMA	-0.067305995	1.2667685	1.2667685

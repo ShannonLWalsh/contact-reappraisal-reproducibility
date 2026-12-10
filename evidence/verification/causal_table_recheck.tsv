@@ -1,0 +1,27 @@
+report	source	outcome	estimate	se	n	unit	lower	upper	p_normal	holm_three_dahl_attitudes
+Dahl 2021	IV col 2	Team performance	0.1333	0.0525	522	proportion	0.03040000000000001	0.2362	0.011115469286384126	0.02223093857276825
+Dahl 2021	IV col 4	Household work	0.0821	0.0407	526	proportion	0.0023280000000000106	0.16187200000000002	0.043674748608481	0.043674748608481
+Dahl 2021	IV col 6	Femininity	0.1382	0.0507	538	proportion	0.03882799999999999	0.237572	0.006413841819412232	0.019241525458236694
+Dahl 2021	IV col 8	Fraction women in assigned military occupation	0.0221	0.0073	657	proportion	0.007792000000000002	0.036408	0.0024666954947437348	
+Dahl 2021	VI col 1	Troop leaders wave 2	-0.0097	0.0493	528	proportion	-0.10632799999999999	0.08692799999999999	0.8440196087569882	
+Dahl 2021	VI col 3	Highest-level leaders wave 2	-0.0061	0.0479	524	proportion	-0.09998399999999999	0.087784	0.8986644621282044	
+Dahl 2021	VI col 5	Foreign operations leaders wave 2	-0.0115	0.0434	519	proportion	-0.096564	0.073564	0.7910272119839122	
+Dahl 2021	VI col 2	Troop leaders wave 3	-0.045	0.0582	369	proportion	-0.159072	0.06907200000000001	0.439406466271534	
+Dahl 2021	VI col 4	Highest-level leaders wave 3	-0.0036	0.061	369	proportion	-0.12316	0.11596	0.9529390507910152	
+Dahl 2021	VI col 6	Foreign operations leaders wave 3	-0.069	0.059	370	proportion	-0.18464	0.04663999999999999	0.2422056536540037	
+Dahl 2021	VII col 1	Team performance wave 3	-0.012	0.0578	370	proportion	-0.12528799999999998	0.10128799999999999	0.8355315772147579	
+Dahl 2021	VII col 2	Team performance change wave 3 minus wave 2	-0.1939	0.094	292	proportion	-0.37814	-0.009660000000000002	0.03913486987029496	
+Dahl 2021	VII col 3	Femininity wave 3	-0.0053	0.067	369	proportion	-0.13662	0.12602	0.9369495220571178	
+Dahl 2021	VII col 4	Femininity change wave 3 minus wave 2	-0.1895	0.0608	302	proportion	-0.308668	-0.070332	0.0018284024510015421	
+Dahl 2021	VII col 5	Fraction women education	-0.0028	0.0226	510	proportion	-0.04709599999999999	0.041496	0.9013993578056274	
+Dahl 2021	VII col 6	Fraction women occupation	0.025	0.0231	654	proportion	-0.020275999999999995	0.070276	0.27914097588674236	
+Dahl 2021	VII col 7	Fraction women workplace	0.0255	0.0226	654	proportion	-0.018795999999999997	0.069796	0.2591853977327677	
+Finseraas 2016	8 col 1	Room exposure × female candidate (cols 3–4 conditional on information=0)	0.513	0.204	367	rating points	0.11316000000000004	0.91284	0.011913172206588649	
+Finseraas 2016	8 col 2	Room exposure × female candidate (cols 3–4 conditional on information=0)	0.358	0.213	335	rating points	-0.05947999999999998	0.77548	0.09281125615596525	
+Finseraas 2016	8 col 3	Room exposure × female candidate (cols 3–4 conditional on information=0)	0.111	0.277	367	rating points	-0.4319200000000001	0.6539200000000001	0.6886247955755562	
+Finseraas 2016	8 col 4	Room exposure × female candidate (cols 3–4 conditional on information=0)	0.005	0.281	335	rating points	-0.54576	0.55576	0.985803514955549	
+Battaglini 2023	3 col 1	Exposure fraction → hire any female clerk	0.5901	0.1948	996	probability per unit exposure fraction	0.20829199999999998	0.971908	0.0024515296785482033	
+Battaglini 2023	3 col 2	Exposure fraction → hire any female clerk	0.659	0.1863	996	probability per unit exposure fraction	0.29385200000000006	1.024148	0.0004042319171086448	
+Battaglini 2023	3 col 3	Exposure fraction → hire any female clerk	0.7628	0.2623	996	probability per unit exposure fraction	0.24869200000000014	1.276908	0.003636082321800399	
+Battaglini 2023	3 col 4	Exposure fraction → hire any female clerk	0.712	0.2603	996	probability per unit exposure fraction	0.201812	1.222188	0.006232242099095988	
+Battaglini 2023	3 col 5	Exposure fraction → hire any female clerk	0.7258	0.2726	925	probability per unit exposure fraction	0.191504	1.2600959999999999	0.0077560456047418526	
