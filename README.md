@@ -10,7 +10,7 @@ This standalone repository documents two quantitative reappraisals of published 
 
 - **Taschler & West (2017):** reconstruction from rounded observed-score summary statistics, alternative structural restrictions, indirect-association decompositions, rounding and distribution diagnostics. This is not a recovery of the original latent AMOS model.
 - **Nicol & Mayrand Nicol (2024):** reproduction from the authors' archived SPSS files; joint quantity/quality regressions, direct contrasts, score and psychometric diagnostics, bootstrap and measurement sensitivity analyses. These are observational associations, not causal mediation or intervention estimates.
-- **Contextual evidence:** non-exhaustive, purposive study inventory and extraction ledgers. These are historical AI-assisted research records, not an independently verified systematic review or an automatically reproducible literature search.
+- **Contextual evidence:** non-exhaustive, purposive study inventory and extraction ledgers. These are historical research records, not an independently verified systematic review or an automatically reproducible literature search.
 
 ## Quick start
 
