@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — complete supplement included
+
+- Added the complete typeset supplementary material in PDF, Word and Markdown, plus an index. The Markdown figure link points to the existing identical reference image.
+- Main manuscript remains excluded. No new statistical analysis, changes to figures, frozen estimates or comparison tolerances. Analysis version remains 1.0.0.
+- Updated repository documentation, citation version and integrity manifest. Previous computational verification remains applicable to the unchanged code and outputs.
+
 ## 1.0.0 — initial repository candidate
 
 - Preserved the five analytical modules, strict comparison runner, 42 frozen output tables and optional standard-reader validator.
@@ -8,4 +14,4 @@
 - Added standalone documentation, data-acquisition instructions, a citation file and ignore rules for local outputs and sensitive input data.
 - Excluded manuscript, supplement, private sign-off sheets, correspondence, participant data and source publications. No repository URL or public DOI assigned; licensing and permissions remain subject to author confirmation.
 
-Repository versions track changes to the computational workflow, source inputs, derived estimates, figures or evidence records. Purely cosmetic edits to the associated working paper do not require a repository version change. Historical audit records are snapshots, not living manuscript references.
+Repository versions track changes to the computational workflow, source inputs, derived estimates, figures, evidence records or supplementary documentation. Analysis versions track substantive analytical changes. Purely cosmetic edits to the associated working paper do not require a repository version change. Historical audit records are snapshots, not living manuscript references.
