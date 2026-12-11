@@ -2,13 +2,13 @@
 
 **Author:** Shannon L. Walsh · Independent researcher · [ORCID 0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
-**Repository release:** 1.0.1 (candidate). **Analysis version:** 1.0.0 (unchanged).
+**Repository release:** 1.0.2 (editorial update). **Analysis version:** 1.0.0 (unchanged).
 
 This standalone repository documents two quantitative reappraisals of published research on contact with women and gender attitudes. It contains executable Python code, frozen aggregate reference outputs, two analytical figures, contextual evidence records, computational verification documentation and the complete supplementary material. The main working paper is intentionally maintained separately. Cosmetic revisions to the main paper do not require updating this repository.
 
 ## Complete supplementary material
 
-The full 17-page companion to the working paper is included, with all seven supplementary tables, Figure S1, detailed methods, results and references. No additional supplementary hosting is needed.
+The full 18-page companion to the working paper is included, with all seven supplementary tables, Figure S1, detailed methods, results and references. No additional supplementary hosting is needed.
 
 - [Read or download the complete supplement (PDF)](supplement/supplement_v1.0_typeset.pdf)
 - [Editable Word version](supplement/supplement_v1.0_typeset.docx) · [Markdown source](supplement/supplement_v1.0_typeset.md)
@@ -125,6 +125,6 @@ OpenAI ChatGPT was used extensively to assist in literature discovery, evidence 
 
 ## Citation, versioning and rights
 
-Use the citation information in `CITATION.cff` and cite the original studies listed in [data provenance](docs/DATA_AND_RIGHTS.md). No DOI or repository URL is asserted yet. Once the repository is public, cite its versioned release (suggested tag `v1.0.1`) or commit hash in the separate paper. If a separate archive DOI is assigned later, add it to the citation metadata. Do not attach the main manuscript to this repository. The supplement is maintained as a versioned snapshot, and the unchanged analysis version remains 1.0.0. Cosmetic edits to the main paper alone do not require a repository update; substantive supplement revisions do. See [CHANGELOG](CHANGELOG.md) and [supplement packaging verification](verification/supplement_inclusion.md).
+Use the citation information in `CITATION.cff` and cite the original studies listed in [data provenance](docs/DATA_AND_RIGHTS.md). Repository: https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility. No repository DOI is asserted. Cite a versioned release or commit hash in the separate paper. If a separate archive DOI is assigned later, add it to the citation metadata. Do not attach the main manuscript to this repository. The supplement is maintained as a versioned snapshot, and the unchanged analysis version remains 1.0.0. Cosmetic edits to the main paper alone do not require a repository update; substantive supplement revisions do. See [CHANGELOG](CHANGELOG.md) and [supplement packaging verification](verification/supplement_inclusion.md).
 
 **Before making this public:** author ethics determination, data-use permissions, licence and privacy clearance remain unconfirmed. No open-source or data licence has been granted. Review [data and rights](docs/DATA_AND_RIGHTS.md) and choose an appropriate licence only if rights permit. Source publications and participant data are deliberately excluded.

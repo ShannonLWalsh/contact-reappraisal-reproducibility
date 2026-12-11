@@ -1,0 +1,33 @@
+check	status	detail
+working_paper: statistical table contents	pass	3 complete tables identical
+working_paper: contextual table noncitation cells	pass	only source labels edited
+working_paper: contextual table sample/outcome cells unchanged	pass	7 contextual data rows
+working_paper: native mathematical objects	pass	31 inline/display math objects
+working_paper: DOI identities	pass	38 distinct DOIs retained
+working_paper: reference entries	pass	40
+working_paper: PDF DOI hyperlinks	pass	38 DOI destinations present
+GitHub hyperlink retained	pass	
+working_paper: numbered footnotes absent	pass	
+working_paper: table/figure callouts	pass	Table 1, Table 2, Table 3, Figure 1, Table 4
+working_paper: obsolete Cross year suffixes absent	pass	
+working_paper: source images unchanged	pass	
+supplement: statistical table contents	pass	6 complete tables identical
+supplement: contextual table noncitation cells	pass	only source labels edited
+supplement: contextual table sample/outcome cells unchanged	pass	15 contextual data rows
+supplement: native mathematical objects	pass	81 inline/display math objects
+supplement: DOI identities	pass	49 distinct DOIs retained
+supplement: reference entries	pass	51
+supplement: PDF DOI hyperlinks	pass	49 DOI destinations present
+supplement: numbered footnotes absent	pass	
+supplement: table/figure callouts	pass	Table S1, Table S2, Table S3, Table S4, Table S5, Table S6, Figure S1, Table S7
+supplement: obsolete Cross year suffixes absent	pass	
+supplement: source images unchanged	pass	
+figure asset figure_1_nicol_slopes.png	pass	
+figure asset figure_S1_shared_factor.png	pass	
+figure asset bootstrap_standardised.tsv	pass	
+figure asset figure_1_nicol_slopes.pdf	pass	
+figure asset hypothetical_shared_factor.tsv	pass	
+figure asset figure_1_nicol_slopes.svg	pass	
+figure asset figure_S1_shared_factor.pdf	pass	
+figure asset make_figures.py	pass	
+figure asset figure_S1_shared_factor.svg	pass	

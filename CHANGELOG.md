@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 — academic referencing and cross-reference standardisation
+
+- Updated the supplementary PDF, Word and Markdown for APA-style author–date referencing, bibliography formatting, DOI links, and table/figure notes and callouts. Stable filenames retained.
+- Analysis version remains 1.0.0. All numerical tables, original analytical code, reference outputs and figures are unchanged; contextual citation labels were corrected. The main manuscript remains excluded.
+- Updated citation metadata and checksums; previous verification documents remain historical snapshots.
+
 ## 1.0.1 — complete supplement included
 
 - Added the complete typeset supplementary material in PDF, Word and Markdown, plus an index. The Markdown figure link points to the existing identical reference image.
