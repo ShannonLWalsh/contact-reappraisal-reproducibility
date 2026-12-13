@@ -27,6 +27,8 @@ The revision module also emits `contact_revision/nicol_distribution.tsv` at runt
 - `followup/expected/alternative_shared_factor.tsv`: alternative hypothetical loadings at 10% assumed shared variance.
 - `followup/expected/prior_slope_checks.tsv`: comparison against previously frozen estimates.
 - `followup/output_inventory.tsv`: file-by-file row counts (not independent tests).
-- `followup/make_figures.py` and `followup/figures/`: current Case A and Case B and S2–S4 figures. Figure S1 remains in `figures/reference/`.
+- `followup/make_figures.py` and `followup/figures/`: current Case A, Case B and S1–S4 figures. Historical graphics remain in `figures/reference/`.
 
 Historical audits and the original 42 output tables remain immutable; their earlier pairwise correlation interpretation is superseded by this addendum.
+
+- `followup/expected/quality_bins_equal_width.tsv`: equal-width descriptive bins used in current Figure S3; historical coarse bins retained.
