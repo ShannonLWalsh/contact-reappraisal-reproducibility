@@ -1,9 +1,9 @@
-# Complete supplementary material — working paper v1.1
+# Supplementary materials
 
-The complete typeset companion to *Contact with women, sexism and gender attitudes: Two quantitative reappraisals and methodological implications*, by Shannon L. Walsh, includes eight supplementary tables, four supplementary figures, the full methods and contextual evidence, and the post-review diagnostic and analysis inventory.
+Current companion: version 1.1.1 (13 December 2026), 21 pages.
 
-- [PDF — authoritative typeset edition](supplement_v1.0_typeset.pdf) (23 pages)
-- [Word — editable source](supplement_v1.0_typeset.docx)
-- [Markdown — complete text, TeX equations and relative figure links](supplement_v1.0_typeset.md)
+- [PDF — authoritative typeset edition](supplement.pdf)
+- [Word — editable source](supplement.docx)
+- [Markdown — complete source](supplement.md)
 
-The legacy filenames are retained to preserve established links; the document itself is v1.1. The main manuscript remains excluded. The initial 42-table analysis workflow is unchanged; follow-up calculations and figures are in `../followup/`. The version 1.1 supplement supersedes earlier interpretations of the military correlations. See the [post-review correction record](../followup/README.md) and [data and rights](../docs/DATA_AND_RIGHTS.md). Repository release proposed: 1.1.0. The archive was prepared against the local v1.0.2 baseline, not a live Git checkout.
+Stable filenames are now canonical. The legacy `supplement_v1.0_typeset.*` names are compatibility copies of the current companion, not historical v1.0 documents. Cite a release or commit for an immutable version. The main manuscript remains excluded. Earlier analysis outputs and the v1.1.0 correction remain unchanged. The new equal-width bins and updated figures are documented in [followup](../followup/README.md). [Data provenance and distribution boundaries](../docs/DATA_AND_RIGHTS.md) describes the scope of the materials.

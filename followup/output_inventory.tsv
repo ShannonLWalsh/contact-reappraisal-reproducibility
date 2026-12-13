@@ -47,3 +47,4 @@ followup/expected/prior_slope_checks.tsv	32	post-review diagnostic; row count is
 followup/expected/quality_bins.tsv	24	post-review diagnostic; row count is not count of independent tests
 followup/expected/quality_summary.tsv	3	post-review diagnostic; row count is not count of independent tests
 followup/expected/robustness.tsv	17	post-review diagnostic; row count is not count of independent tests
+followup/expected/quality_bins_equal_width.tsv	36	descriptive reaggregation for v1.1.1 Figure S3; not independent tests

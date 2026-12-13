@@ -2,18 +2,18 @@
 
 **Author:** Shannon L. Walsh · Independent researcher · [ORCID 0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
-**Repository release:** 1.1.0 (post-review update). **Original analysis workflow:** 1.0.0 (unchanged); **post-review addendum:** 1.1.0.
+**Repository release:** 1.1.2 (documentation refinement). **Original analysis workflow:** 1.0.0 (unchanged); **post-review addendum:** 1.1.0.
 
-This standalone repository documents two quantitative reappraisals of published research on contact with women and gender attitudes. It contains executable Python code, frozen aggregate reference outputs, analytical figures (revised and historical), contextual evidence records, computational verification documentation and the complete supplementary material. The main working paper is intentionally maintained separately. Cosmetic revisions to the main paper do not require updating this repository.
+This standalone repository documents two quantitative reappraisals of published research on contact with women and gender attitudes. It contains executable Python code, frozen aggregate reference outputs, analytical figures (revised and historical), contextual evidence records, computational verification documentation and the complete supplementary material. The main working paper is maintained separately.
 
 ## Complete supplementary material
 
-The full 23-page companion to the working paper is included, with all eight supplementary tables, Figures S1–S4, detailed methods, results and references. No additional supplementary hosting is needed.
+The full 21-page companion to the working paper is included, with all eight supplementary tables, Figures S1–S4, detailed methods, results and references. 
 
-- [Read or download the complete supplement (PDF)](supplement/supplement_v1.0_typeset.pdf)
-- [Editable Word version](supplement/supplement_v1.0_typeset.docx) · [Markdown source](supplement/supplement_v1.0_typeset.md)
+- [Read or download the complete supplement (PDF)](supplement/supplement.pdf)
+- [Editable Word version](supplement/supplement.docx) · [Markdown source](supplement/supplement.md)
 
-The PDF is the authoritative typeset copy. GitHub may render the Markdown mathematics differently; the Word file retains native editable equations. See the [supplement index](supplement/README.md) for provenance.
+The PDF is the authoritative typeset copy. Stable supplement filenames are canonical; legacy versioned names are compatibility copies. GitHub may render the Markdown mathematics differently; the Word file retains native editable equations. See the [supplement index](supplement/README.md) for provenance.
 
 ## Important post-review correction
 
@@ -82,18 +82,19 @@ By default, the script reads `expected/contact_phase9/bootstrap_standardised.tsv
 
 *Nominal restandardised percentile bootstrap intervals. The military quality coefficient is sensitive to inferential method. The associations do not identify causal effects.*
 
-![Sensitivity of coefficient contrasts to assumed shared variance](figures/reference/figure_S1_shared_factor.png)
+![Current shared-factor sensitivity under alternative loadings](followup/figures/figure_S1_shared_factor.png)
 
-*Illustrative equal-loading shared-factor scenarios, not empirically estimated bias. Connecting lines guide the eye.*
+*Illustrative shared-factor scenarios, not empirically estimated bias.*
 
 ### Reproduce the post-review checks and current figures
 
 ```sh
 python followup/checks.py /path/to/z9juc-osfstorage-archive.zip
+python followup/equal_width_bins.py /path/to/z9juc-osfstorage-archive.zip
 python followup/make_figures.py
 ```
 
-The first command requires the original SPSS archive and writes aggregate diagnostics only. The second requires no raw data and draws the five new/revised graphics from frozen tables. Use `--checks-dir followup/generated --output-dir followup/generated_figures` for freshly regenerated diagnostics. Figure S1 remains the original shared-factor graphic. See [addendum instructions](followup/README.md). Current figures are in `followup/figures/`; `figures/reference/` remains a historical snapshot.
+The first two commands require the original SPSS archive and write aggregate diagnostics only (six original addendum tables and one new equal-width-bin table). The figure command requires no raw data and draws all six current figures from frozen tables. Use `--checks-dir followup/generated --output-dir followup/generated_figures` after both aggregate commands for freshly regenerated diagnostics. Figure S1 includes the alternative loading scenarios; Figure 2 retains its earlier design. See [addendum instructions](followup/README.md). Current figures are in `followup/figures/`; `figures/reference/` remains a historical snapshot.
 
 ![Current Case B slopes and contrasts](followup/figures/figure_caseB_slopes.png)
 
@@ -135,7 +136,7 @@ The largest reported Windows gradient was 0.000222064751 versus 0.000222523255 i
 | `CITATION.cff`, `CHANGELOG.md` | Citation and analysis-version history |
 | `SHA256SUMS.txt` | Exact package-file hashes at preparation |
 
-See the [results map](docs/RESULTS_MAP.md) to identify a specific result without relying on manuscript numbering. Evidence audits are preserved historical snapshots; they need not be updated for changes in typography.
+See the [results map](docs/RESULTS_MAP.md) to identify a specific result without relying on manuscript numbering. Evidence audits are preserved historical snapshots.
 
 ## Scientific limits and transparency
 
@@ -145,6 +146,6 @@ OpenAI ChatGPT was used extensively to assist in literature discovery, evidence 
 
 ## Citation, versioning and rights
 
-Use the citation information in `CITATION.cff` and cite the original studies listed in [data provenance](docs/DATA_AND_RIGHTS.md). Repository: https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility. No repository DOI is asserted. Cite a versioned release or commit hash in the separate paper. If a separate archive DOI is assigned later, add it to the citation metadata. Do not attach the main manuscript to this repository. The supplement is maintained as a versioned snapshot, and the original analytical workflow remains 1.0.0, with a separate 1.1.0 diagnostic addendum. Cosmetic edits to the main paper alone do not require a repository update; substantive supplement revisions do. See [CHANGELOG](CHANGELOG.md) and [supplement packaging verification](verification/supplement_inclusion.md).
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff). The original studies are listed in [data provenance](docs/DATA_AND_RIGHTS.md). Repository: https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility. No repository DOI is assigned in these materials. Versioned releases and commit hashes identify specific repository snapshots. The original analytical workflow is 1.0.0, with a 1.1.0 diagnostic addendum and a 1.1.1 equal-width distribution reaggregation. The complete supplement is included as version 1.1.1. See the [changelog](CHANGELOG.md) and [supplement verification](verification/supplement_inclusion.md).
 
-**Release status and outstanding requirements:** The author reports that the GitHub repository has been created. Author ethics determination, data-use and redistribution permissions, licence and privacy clearance remain unconfirmed. Repository visibility does not establish these requirements; the author must review and resolve them before further public dissemination. No confirmation of live repository visibility or rights status is asserted. No open-source or data licence has been granted. Review [data and rights](docs/DATA_AND_RIGHTS.md) and choose an appropriate licence only if rights permit. Source publications and participant data are deliberately excluded.
+The applicable secondary-analysis ethics determination, data-use and redistribution permissions, privacy clearance and licensing have not been confirmed. No institutional approval or exemption is claimed. No software or data licence is granted by these materials. Original participant data and source publications are excluded. [Data provenance and distribution boundaries](docs/DATA_AND_RIGHTS.md) describe the scope of the materials.

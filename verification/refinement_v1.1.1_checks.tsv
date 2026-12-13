@@ -1,0 +1,28 @@
+check	status	detail
+working_paper table count	pass	4
+working_paper Table 1	pass	All cell text identical
+working_paper Table 2	pass	Point estimates identical; intervals removed from main Table 2 only
+working_paper Table 3	pass	All cell text identical
+working_paper Table 4	pass	All cell text identical
+working_paper bibliography	pass	Bibliography text unchanged
+working_paper DOI hyperlinks	pass	38
+working_paper version	pass	15 pages; header/footer version agrees
+GitHub hyperlink	pass	Clickable repository URL
+supplement table count	pass	8
+supplement Table 1	pass	All cell text identical
+supplement Table 2	pass	All cell text identical
+supplement Table 3	pass	All cell text identical
+supplement Table 4	pass	All cell text identical
+supplement Table 5	pass	All cell text identical
+supplement Table 6	pass	All cell text identical
+supplement Table 7	pass	All cell text identical
+supplement Table 8	pass	All cell text identical
+supplement bibliography	pass	Bibliography text unchanged
+supplement DOI hyperlinks	pass	49
+supplement version	pass	21 pages; header/footer version agrees
+Rounding ranges	pass	Six range pairs agree with frozen A3 output at 3 decimals
+Equal-width bin counts	pass	36 bins; all sample counts preserved
+Historical bin aggregation	pass	New bins reproduce all 24 original coarse-bin counts
+Equal-width rerun	pass	Byte-identical aggregate output on second execution
+Figure 2 retained	pass	Original PNG/PDF/SVG preserved
+Archived analytical and verification files	pass	65 original files byte-identical (including 42 historical and six follow-up tables)
