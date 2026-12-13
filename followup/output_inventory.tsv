@@ -1,0 +1,49 @@
+file	data_rows	scope
+expected/contact_nicol/contrasts.tsv	6	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/gender_interactions.tsv	6	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/joint_regressions.tsv	15	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/mediation.tsv	82	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/reproduction_ledger.tsv	172	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/sample_audit.tsv	3	frozen historical output; row count is not count of independent tests
+expected/contact_nicol/sensitivity.tsv	13	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/fit.tsv	38	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/invariance.tsv	7	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/items.tsv	231	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/loadings.tsv	264	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/parallel_analysis.tsv	231	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/raw_range_audit.tsv	18	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/regression_sensitivity.tsv	18	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/reverse_checks.tsv	53	frozen historical output; row count is not count of independent tests
+expected/contact_nicol_psychometrics/scale_summary.tsv	24	frozen historical output; row count is not count of independent tests
+expected/contact_phase9/bootstrap_standardised.tsv	27	frozen historical output; row count is not count of independent tests
+expected/contact_phase9/hypothetical_shared_factor.tsv	24	frozen historical output; row count is not count of independent tests
+expected/contact_revision/nicol_added_regressions.tsv	20	frozen historical output; row count is not count of independent tests
+expected/contact_revision/nicol_attenuation.tsv	4	frozen historical output; row count is not count of independent tests
+expected/contact_revision/tw_centered_product.tsv	4	frozen historical output; row count is not count of independent tests
+expected/contact_revision/tw_distribution_attrition.tsv	2	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/bivariate.tsv	24	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/conditional_independence_checks.tsv	6	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/contrasts.tsv	46	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/correlations_study1.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/correlations_study2.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/covariance_study1.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/covariance_study2.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/descriptives.tsv	16	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/equivalence.tsv	2	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/indirect_effects.tsv	102	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/joint_regressions.tsv	112	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/matrix_checks.tsv	2	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/model_fit.tsv	16	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/nested_comparisons.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/paths.tsv	114	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/product_term_exploratory.tsv	16	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/published_path_arithmetic.tsv	3	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/residual_covariance.tsv	6	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/retention_contrasts.tsv	8	frozen historical output; row count is not count of independent tests
+expected/contact_taschler/rounding_sensitivity.tsv	58	frozen historical output; row count is not count of independent tests
+followup/expected/alternative_shared_factor.tsv	12	post-review diagnostic; row count is not count of independent tests
+followup/expected/military_correlations.tsv	28	post-review diagnostic; row count is not count of independent tests
+followup/expected/prior_slope_checks.tsv	32	post-review diagnostic; row count is not count of independent tests
+followup/expected/quality_bins.tsv	24	post-review diagnostic; row count is not count of independent tests
+followup/expected/quality_summary.tsv	3	post-review diagnostic; row count is not count of independent tests
+followup/expected/robustness.tsv	17	post-review diagnostic; row count is not count of independent tests

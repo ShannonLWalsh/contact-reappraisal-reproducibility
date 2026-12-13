@@ -1,0 +1,33 @@
+study	specification	term	max_absolute_error
+1	Archived	Q	4.184738778e-09
+1	Archived	V	2.288811807e-09
+1	Age adjusted	Q	3.367551488e-09
+1	Age adjusted	V	1.81043458e-09
+1	Exclude under 4 min	quan_tot	2.775557562e-17
+1	Exclude under 4 min	qual_tot	5.551115123e-17
+2	Archived	Q	3.876209992e-09
+2	Archived	V	4.607002391e-09
+2	Age adjusted	Q	6.858199009e-10
+2	Age adjusted	V	3.500943813e-09
+2	Exclude under 4 min	quan_tot	9.454242944e-17
+2	Exclude under 4 min	qual_tot	5.551115123e-17
+2	Matched demographic cases	quan_tot	8.67361738e-17
+2	Matched demographic cases	qual_tot	5.551115123e-17
+2	Demographic adjustment	quan_tot	8.326672685e-17
+2	Demographic adjustment	qual_tot	8.326672685e-17
+2	Omit WM11	Q	4.903465411e-10
+2	Omit WM11	V	4.06580658e-10
+3	Archived	Q	3.819728187e-09
+3	Archived	V	9.834180137e-10
+3	Age adjusted	Q	1.086601142e-09
+3	Age adjusted	V	4.467554715e-09
+3	Exclude under 4 min	quan_tot	8.326672685e-17
+3	Exclude under 4 min	qual_tot	5.551115123e-17
+3	Matched demographic cases	quan_tot	5.724587471e-17
+3	Matched demographic cases	qual_tot	9.714451465e-17
+3	Demographic adjustment	quan_tot	6.938893904e-17
+3	Demographic adjustment	qual_tot	5.551115123e-17
+3	Omit WM11	Q	2.587536435e-10
+3	Omit WM11	V	3.469423082e-10
+3	Reverse WM11	Q	1.7416453e-10
+3	Reverse WM11	V	4.609465587e-10

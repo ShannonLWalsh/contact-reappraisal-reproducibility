@@ -1,0 +1,23 @@
+check	status	detail
+historical output tables	pass	42 original tables unchanged byte-for-byte; five-module runner not rerun this turn
+historical scripts and tables	pass	52 original archive members byte-identical (including run_all and reader validator)
+working_paper prior tables	pass	4 original tables unchanged; no added table
+working_paper native equations	pass	31 native math elements identical
+working_paper references	pass	reference-list paragraph texts unchanged
+working_paper links	pass	41 prior unique hyperlink destinations retained
+working_paper rendered	pass	16 pages; rendered and visually inspected at page/contact-sheet scale
+working_paper version	pass	version 1.1 running header on all pages
+supplement prior tables	pass	7 original tables unchanged; one inventory added
+supplement native equations	pass	81 native math elements identical
+supplement references	pass	reference-list paragraph texts unchanged
+supplement links	pass	51 prior unique hyperlink destinations retained
+supplement rendered	pass	23 pages; rendered and visually inspected at page/contact-sheet scale
+supplement version	pass	version 1.1 running header on all pages
+military pairwise matches	pass	17/28; max absolute discrepancy .029204
+military listwise matches	pass	28/28; max absolute discrepancy .004914
+post-review additive models	pass	17 specifications; all slopes and covariance-based HC3 contrasts archived
+matching previous estimates	pass	32/32 slope and CI comparisons; maximum absolute error 4.61e-09
+alternative factor scenarios	pass	12 positive-definite scenarios; no empirical calibration
+civilian contrast intervals	pass	nominal HC3 contrasts all civilian displayed intervals exclude zero; military include zero
+new/revised figure assets	pass	five new/revised figures plus unchanged shared-factor figure; main has 2, supplement 4
+supplement Markdown figure links	pass	all local figure assets present

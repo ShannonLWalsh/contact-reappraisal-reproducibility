@@ -7,7 +7,7 @@ authors:
     given-names: Shannon L.
     affiliation: Independent researcher
     orcid: "https://orcid.org/0009-0009-7755-0223"
-version: "1.0.2"
+version: "1.1.0"
 repository-code: "https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility"
 keywords:
   - intergroup contact

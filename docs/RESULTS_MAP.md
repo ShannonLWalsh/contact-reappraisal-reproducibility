@@ -18,3 +18,15 @@ All paths are relative to the repository root. Read the frozen aggregate values 
 | Contextual evidence, source and extraction provenance | `evidence/verification/`: `report_inventory.tsv`, `study_appraisal.tsv`, `estimate_ledger.tsv`, `causal_table_recheck.tsv`, `bhatnagar_extract.tsv`, `family_checks_updated.tsv`; `evidence/` audit files |
 
 The revision module also emits `contact_revision/nicol_distribution.tsv` at runtime; it has no frozen counterpart among the original 42 comparisons, so it is not counted as a matched reference table. Module `environment.json` files record local execution metadata and are not reference comparisons. Figure generation uses the same data but binary graphics may differ across fonts, versions or PDF metadata. See `external_verification.md` for the cross-platform diagnostic difference.
+
+## Post-review diagnostics (v1.1.0)
+
+- `followup/expected/military_correlations.tsv`: corrected interpretation of the original pairwise mismatch.
+- `followup/expected/robustness.tsv`: 17 selected additive specifications with direct covariance-based HC3 contrasts.
+- `followup/expected/quality_bins.tsv`, `quality_summary.tsv`: coarse aggregate score distributions.
+- `followup/expected/alternative_shared_factor.tsv`: alternative hypothetical loadings at 10% assumed shared variance.
+- `followup/expected/prior_slope_checks.tsv`: comparison against previously frozen estimates.
+- `followup/output_inventory.tsv`: file-by-file row counts (not independent tests).
+- `followup/make_figures.py` and `followup/figures/`: current Case A and Case B and S2–S4 figures. Figure S1 remains in `figures/reference/`.
+
+Historical audits and the original 42 output tables remain immutable; their earlier pairwise correlation interpretation is superseded by this addendum.

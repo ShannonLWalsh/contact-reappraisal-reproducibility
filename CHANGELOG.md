@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 — post-review correction and diagnostic addendum (13 December 2026)
+
+- Corrected the military correlation interpretation after external feedback: all 28 match with listwise deletion at N=94. The original pairwise reproduction ledger remains historical.
+- Added separate aggregate-only verification, selected additive HC3 direct contrasts, distributions and alternative shared-factor scenarios, plus five new/revised figures. Original five modules, 42 frozen tables, tolerances and Figure S1 unchanged.
+- Updated the complete supplement to v1.1, preserving stable filenames, and added a retrospective analytical inventory. Main manuscript excluded.
+- Reconciled release-status wording without asserting ethics, permissions or licensing clearance. Prepared against archived v1.0.2, not live GitHub.
+
 ## 1.0.2 — academic referencing and cross-reference standardisation
 
 - Updated the supplementary PDF, Word and Markdown for APA-style author–date referencing, bibliography formatting, DOI links, and table/figure notes and callouts. Stable filenames retained.

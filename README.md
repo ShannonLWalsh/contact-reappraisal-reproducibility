@@ -2,18 +2,22 @@
 
 **Author:** Shannon L. Walsh · Independent researcher · [ORCID 0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
-**Repository release:** 1.0.2 (editorial update). **Analysis version:** 1.0.0 (unchanged).
+**Repository release:** 1.1.0 (post-review update). **Original analysis workflow:** 1.0.0 (unchanged); **post-review addendum:** 1.1.0.
 
-This standalone repository documents two quantitative reappraisals of published research on contact with women and gender attitudes. It contains executable Python code, frozen aggregate reference outputs, two analytical figures, contextual evidence records, computational verification documentation and the complete supplementary material. The main working paper is intentionally maintained separately. Cosmetic revisions to the main paper do not require updating this repository.
+This standalone repository documents two quantitative reappraisals of published research on contact with women and gender attitudes. It contains executable Python code, frozen aggregate reference outputs, analytical figures (revised and historical), contextual evidence records, computational verification documentation and the complete supplementary material. The main working paper is intentionally maintained separately. Cosmetic revisions to the main paper do not require updating this repository.
 
 ## Complete supplementary material
 
-The full 18-page companion to the working paper is included, with all seven supplementary tables, Figure S1, detailed methods, results and references. No additional supplementary hosting is needed.
+The full 23-page companion to the working paper is included, with all eight supplementary tables, Figures S1–S4, detailed methods, results and references. No additional supplementary hosting is needed.
 
 - [Read or download the complete supplement (PDF)](supplement/supplement_v1.0_typeset.pdf)
 - [Editable Word version](supplement/supplement_v1.0_typeset.docx) · [Markdown source](supplement/supplement_v1.0_typeset.md)
 
 The PDF is the authoritative typeset copy. GitHub may render the Markdown mathematics differently; the Word file retains native editable equations. See the [supplement index](supplement/README.md) for provenance.
+
+## Important post-review correction
+
+All 28 military correlations in Nicol & Mayrand Nicol (2024) match to rounding precision after listwise deletion over the eight correlation variables (N=94). The original pairwise analysis matched 17/28; the maximum discrepancy falls from .029204 to .004914. The original syntax is unknown. The all-95 focal regressions are retained and other reporting and scoring questions remain. Historical ledgers and claim audits preserve the earlier pairwise output but its interpretation is superseded. See the [post-review diagnostic record](followup/README.md), [aggregate comparison](followup/expected/military_correlations.tsv), and updated supplement.
 
 ## Research scope
 
@@ -65,7 +69,7 @@ python validate_standard_reader.py "/path/to/z9juc-osfstorage-archive.zip"
 
 This compares numerical fields, missingness and Study 2 filter counts in original row order and writes only aggregate flags to `standard_reader_check.tsv`. The standard library version used by the author was not recorded in the supplied verification report. The optional dependency is intentionally separate from the pinned analysis dependencies. The check is not a validation of questionnaire wording or score validity.
 
-### Regenerate the figures (no raw data needed)
+### Regenerate the original historical figures (no raw data needed)
 
 ```sh
 python -m pip install -r requirements-figures.txt
@@ -82,11 +86,26 @@ By default, the script reads `expected/contact_phase9/bootstrap_standardised.tsv
 
 *Illustrative equal-loading shared-factor scenarios, not empirically estimated bias. Connecting lines guide the eye.*
 
+### Reproduce the post-review checks and current figures
+
+```sh
+python followup/checks.py /path/to/z9juc-osfstorage-archive.zip
+python followup/make_figures.py
+```
+
+The first command requires the original SPSS archive and writes aggregate diagnostics only. The second requires no raw data and draws the five new/revised graphics from frozen tables. Use `--checks-dir followup/generated --output-dir followup/generated_figures` for freshly regenerated diagnostics. Figure S1 remains the original shared-factor graphic. See [addendum instructions](followup/README.md). Current figures are in `followup/figures/`; `figures/reference/` remains a historical snapshot.
+
+![Current Case B slopes and contrasts](followup/figures/figure_caseB_slopes.png)
+
+*Nominal HC3 and restandardised bootstrap intervals; not causal effects.*
+
 ## Verification record
 
 | Check | Result |
 |---|---|
 | Fresh-directory test of the unchanged analysis workflow (release 1.0.0) | Five modules completed; 42/42 frozen tables matched |
+| Post-review listwise check | 28/28 printed military correlations match at N=94 |
+| Post-review regression check | 17 additive specifications; 32/32 previous slope/interval comparisons matched |
 | Earlier reference-environment execution | Five modules completed; 42/42 frozen tables matched |
 | Figure redraw in this environment | Both figures pixel-identical to frozen PNGs, from reference and regenerated outputs |
 | Author's Windows standard-reader comparison | 304/304 passed (303 numeric-field comparisons and one filter-count check) |
@@ -105,7 +124,8 @@ The largest reported Windows gradient was 0.000222064751 versus 0.000222523255 i
 | `contact_revision/` | Additional specification and distribution sensitivities |
 | `contact_phase9/` | Restandardised bootstrap and illustrative shared-factor analysis |
 | `expected/` | 42 frozen aggregate comparison tables |
-| `figures/` | Figure code and reference graphics |
+| `figures/` | Historical figure code and reference graphics |
+| `followup/` | Post-review correction, aggregate diagnostics, current figure code, figures and output inventory |
 | `evidence/` | Frozen contextual inventory, appraisals, estimates and historical audits |
 | `supplement/` | Complete supplementary document (PDF, Word and Markdown) |
 | `external_windows/`, `verification/` | Archived and package-level verification records |
@@ -125,6 +145,6 @@ OpenAI ChatGPT was used extensively to assist in literature discovery, evidence 
 
 ## Citation, versioning and rights
 
-Use the citation information in `CITATION.cff` and cite the original studies listed in [data provenance](docs/DATA_AND_RIGHTS.md). Repository: https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility. No repository DOI is asserted. Cite a versioned release or commit hash in the separate paper. If a separate archive DOI is assigned later, add it to the citation metadata. Do not attach the main manuscript to this repository. The supplement is maintained as a versioned snapshot, and the unchanged analysis version remains 1.0.0. Cosmetic edits to the main paper alone do not require a repository update; substantive supplement revisions do. See [CHANGELOG](CHANGELOG.md) and [supplement packaging verification](verification/supplement_inclusion.md).
+Use the citation information in `CITATION.cff` and cite the original studies listed in [data provenance](docs/DATA_AND_RIGHTS.md). Repository: https://github.com/ShannonLWalsh/contact-reappraisal-reproducibility. No repository DOI is asserted. Cite a versioned release or commit hash in the separate paper. If a separate archive DOI is assigned later, add it to the citation metadata. Do not attach the main manuscript to this repository. The supplement is maintained as a versioned snapshot, and the original analytical workflow remains 1.0.0, with a separate 1.1.0 diagnostic addendum. Cosmetic edits to the main paper alone do not require a repository update; substantive supplement revisions do. See [CHANGELOG](CHANGELOG.md) and [supplement packaging verification](verification/supplement_inclusion.md).
 
-**Before making this public:** author ethics determination, data-use permissions, licence and privacy clearance remain unconfirmed. No open-source or data licence has been granted. Review [data and rights](docs/DATA_AND_RIGHTS.md) and choose an appropriate licence only if rights permit. Source publications and participant data are deliberately excluded.
+**Release status and outstanding requirements:** The author reports that the GitHub repository has been created. Author ethics determination, data-use and redistribution permissions, licence and privacy clearance remain unconfirmed. Repository visibility does not establish these requirements; the author must review and resolve them before further public dissemination. No confirmation of live repository visibility or rights status is asserted. No open-source or data licence has been granted. Review [data and rights](docs/DATA_AND_RIGHTS.md) and choose an appropriate licence only if rights permit. Source publications and participant data are deliberately excluded.

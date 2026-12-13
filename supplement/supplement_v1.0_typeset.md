@@ -2,17 +2,17 @@
 
 *Companion to Contact with women, sexism and gender attitudes: Two quantitative reappraisals and methodological implications*
 
-*Version 1.0 • 10 December 2026 • Not peer reviewed*
+*Version 1.1 • 13 December 2026 • Not peer reviewed*
 
 **Shannon L. Walsh** | Independent researcher | ORCID: [0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
-This companion preserves the detailed v0.2 analyses and contextual findings moved out of the main text. Numerical results are inherited unless explicitly identified as Phase 9 or newly checked. The main manuscript supersedes any older inferential wording; no older interval is silently removed. All analyses are retrospective. This is not a completed systematic-review supplement.
+This companion preserves the detailed v0.2 analyses and contextual findings moved out of the main text, with post-review corrections and additional diagnostics identified in version 1.1. Historical numerical outputs remain archived. All analyses are retrospective; this is not a completed systematic-review supplement.
 
 ## S1. Case A: full methods and diagnostics
 
 ## Case study A: Summary-statistic reappraisal
 
-Taschler and West (2017) surveyed 170 men and 280 women. The contact index was the product of mean quantity (1–5) and signed quality (−3 to +3) ratings. HS, BS and RMA were modelled as latent variables using item parcels, and each sexual violence-related outcome had two indicators. We transcribed the printed eight-variable correlation matrices and standard deviations (Taschler & West, 2017, Tables 1–2, pp. 477, 479). The original participant data, indicator covariance matrices, parcel allocations and AMOS files were unavailable. Our models therefore use observed scale scores and are not exact latent-model reproductions.
+Taschler and West (2017) surveyed 170 men and 280 women. The contact index was the product of mean quantity (1–5) and signed quality (−3 to +3) ratings. HS, BS and RMA were modelled as latent variables using item parcels, and each sexual violence-related outcome had two indicators. We transcribed the printed eight-variable correlation matrices and standard deviations (Taschler & West, 2017, Tables 1–2, pp. 477, 479). The original participant data, indicator covariance matrices, parcel allocations and AMOS files were unavailable. Our models therefore use observed scale scores and are not exact latent-model reproductions. The contact-quality description on p. 476 of Taschler and West (2017) says seven items but lists eight descriptors. The administered set and actual scoring require clarification; this does not change reconstructions from the printed matrices.
 
 Let $C$ denote the product index, $H$ and $B$ the two sexism scores, $R$ rape myth acceptance, and $Y$ the sample-specific outcome. The initial inferred model regresses $H$ and $B$ on $C$, $R$ on $C$, $H$ and $B$, and $Y$ on $H$, $B$ and $R$. It imposes zero H–B residual covariance and no direct C–Y path. The specification is an inference from the published description, reported paths and degrees of freedom; it is not established by those details alone. We compared it with a model freeing the H–B covariance, models adding a direct C–Y path, a reduced model omitting B, a reverse-order reduced model, and a distinct same-degrees-of-freedom alternative. The model freeing the residual covariance and adding a direct path is saturated at the observed-score level.
 
@@ -105,7 +105,7 @@ Item-level diagnostics included corrected item–rest correlations, Cronbach's a
 
 ## Case study B: Reappraising contact with women leaders and military attitudes
 
-The archived files contained 95, 380 and 374 records. The stored filter in Study 2 selects exactly 367 records, reproducing the reported analytical sample; the sample-size discrepancy is resolved. Study 2 reproduced 20/20 printed civilian path/indirect point estimates to reported precision, and Study 3 reproduced 17/20. Descriptive and correlation checks were generally close in the civilian studies; 11 of 28 Study 1 correlations differed beyond rounding, with a maximum absolute discrepancy near .029. The male civilian empathy mean/SD in the archive were 4.951/.883 versus the printed 3.15/.50; the archived score nevertheless reproduced the relevant path estimate. The original syntax is needed to resolve smaller discrepancies.
+The archived files contained 95, 380 and 374 records. The stored filter in Study 2 selects exactly 367 records, reproducing the reported analytical sample; the sample-size discrepancy is resolved. Study 2 reproduced 20/20 printed civilian path/indirect point estimates to reported precision, and Study 3 reproduced 17/20. Descriptive and correlation checks were generally close in the civilian studies; 11 of 28 Study 1 correlations differed beyond rounding under the original pairwise procedure (maximum .029204). A post-review check using listwise deletion over the eight variables excludes one record with missing age (N = 94): all 28 correlations match within .005 (maximum .004914). The published correlation matrix is thus consistent with listwise deletion, not an unexplained reporting discrepancy; the exact original syntax remains unknown. Using the same 94 records without age adjustment produces quantity .0352, quality .1939 and contrast .1587, close to the 95-record values .0342, .1954 and .1612. Other descriptive discrepancies are not thereby resolved. The male civilian empathy mean/SD in the archive were 4.951/.883 versus the printed 3.15/.50; the archived score nevertheless reproduced the relevant path estimate. The original syntax is needed to resolve smaller discrepancies.
 
 The archived contact quantity score divides a five-item sum by six. Rescaling to the five-item mean largely reproduces printed descriptives, while male quantity mediation appears to use the archived divisor. Female mediation uses summed-score units rather than male mean-score units. The constant rescaling does not alter correlations or standardised regressions, but raw coefficients should not be compared across samples without harmonising scale units.
 
@@ -137,7 +137,7 @@ The earlier 5,000-resample, restandardised bootstrap quality-minus-quantity slop
 
 *Note.* β = standardised regression coefficient; CI = confidence interval; HC3 = heteroskedasticity-consistent standard errors (type 3). Exploratory HC3 intervals, within-analysis-sample standardisation. The four-minute threshold is not a validated exclusion rule. Demographic models adjust for age, work years, education and first language.
 
-The alpha-disattenuated quality-minus-quantity contrast increases from .225 to .267 in civilian men, and from .247 to .322 in civilian women under archived scoring (.291 with harmonised WM11 scoring). Thus lower internal consistency of quantity does not explain the contrast under this specific classical-error model; it does not rule out differential measurement error, shared evaluative variance or the questionable use of alpha for a heterogeneous quantity composite. No confidence intervals are attached to the corrected estimates. Quality is negatively skewed (bias-corrected skewness −.831, −.662 and −.952); 17.9%, 14.4% and 17.1% score at least 6.5/7, while only 3.2%, 3.5% and 5.9% reach the exact maximum. Near-ceiling concentration need not inflate correlations and may restrict their range. The civilian samples include 15 and 16 responses completed in under four minutes, with minima of 2.05 and 2.92 minutes; excluding them does not resolve the shared-method problem or demonstrate those responses were invalid.
+The alpha-disattenuated quality-minus-quantity contrast increases from .225 to .267 in civilian men, and from .247 to .322 in civilian women under archived scoring (.291 with harmonised WM11 scoring). Thus lower internal consistency of quantity does not explain the contrast under this specific classical-error model; it does not rule out differential measurement error, shared evaluative variance or the questionable use of alpha for a heterogeneous quantity composite. No confidence intervals are attached to the corrected estimates. Quality is negatively skewed (bias-corrected skewness −.831, −.662 and −.952); 17.9%, 14.4% and 17.1% score at least 6.5/7, while only 3.2%, 3.5% and 5.9% reach the exact maximum. Upper-end concentration need not inflate correlations and may restrict their range; these proportions do not establish a severe ceiling effect (Figure S3). The civilian samples include 15 and 16 responses completed in under four minutes, with minima of 2.05 and 2.92 minutes; excluding them does not resolve the shared-method problem or demonstrate those responses were invalid.
 
 Table S6 summarises the original hypotheses and the corresponding evidence.
 
@@ -153,7 +153,7 @@ Table S6 summarises the original hypotheses and the corresponding evidence.
 
 *Note.* H1–H5 = original hypotheses of Nicol and Mayrand Nicol (2024); the military joint interval uses HC3 standard errors. The military mediation analyses were not fitted because of sample size. Twelve specific indirect tests were conducted across civilian models; the intervals are nominal, and rounded lower limits of .00 do not establish whether the unrounded limit is positive. H5 did not predict an anxiety pathway. Explanations involving hierarchy and categorisation in the Discussion are plausible hypotheses, not tested mechanisms.
 
-In original-style mediation models, the male quantity–anxiety and quality–perspective-taking indirect associations were reproduced with nominal bootstrap intervals excluding zero. The quality–anxiety interval was borderline [−.0009, .0662], consistent with sensitivity to resampling settings. When both contact predictors are included, none of the quantity indirect intervals excludes zero. The male quality–perspective-taking association remains detectable (standardised indirect .053 [.009, .116]); none of the six female joint indirect intervals excludes zero. The original suggestion of distinct quantity and quality mechanisms is therefore specification-sensitive. This comparison does not imply the joint model estimates the total effect of increasing quantity, since quantity may affect quality.
+In original-style mediation models, the male quantity–anxiety and quality–perspective-taking indirect associations were reproduced with nominal bootstrap intervals excluding zero. The separate male anxiety indirect estimates are .030627 [.002859, .071609] for quantity and .030674 [−.000892, .066207] for quality. Their near-identical raw point estimates have different nominal significance classifications. Because exposure units differ, neither equality nor a mechanism difference follows from this comparison. When both contact predictors are included, none of the quantity indirect intervals excludes zero. The male quality–perspective-taking association remains detectable (standardised indirect .053 [.009, .116]); none of the six female joint indirect intervals excludes zero. The original suggestion of distinct quantity and quality mechanisms is therefore specification-sensitive. This comparison does not imply the joint model estimates the total effect of increasing quantity, since quantity may affect quality.
 
 The attitude item WM11 has a corrected item–rest correlation of .544 and .592 in the male datasets, but −.628 in the archived female scoring. Harmonising the female item direction increases alpha from .741 to .878 (omission yields .866), and increases the quality slope from .241 to .264 [.127, .401] (omission .257 [.117, .397]). The quality finding survives the potential scoring correction. The actual questionnaire wording remains essential before treating the harmonised coding as definitive.
 
@@ -187,13 +187,39 @@ $$
 r(V_0,Y_0)=\frac{r(V,Y)-m}{1-m}
 $$
 
-We fit the same two-predictor regression using the adjusted positive-definite matrix. This deliberately restrictive model is not a fitted measurement model; other loadings and correlations change the conclusions. The civilian equality thresholds are .18019 and .17749; neither is an estimate of actual bias. Complete sensitivity results are in the replication archive (expected/contact_phase9/hypothetical_shared_factor.tsv). Figure S1 plots the calculated contrasts across the assumed shared-variance scenarios.
+We fit the same two-predictor regression using the adjusted positive-definite matrix. This deliberately restrictive model is not a fitted measurement model; other loadings and correlations change the conclusions. The civilian equality thresholds are .18019 and .17749; neither is an estimate of actual bias. At the same illustrative 10% fraction, assigning the factor instead to quantity and the outcome enlarges the civilian contrasts to .384 and .425; equal loadings on both exposures and the outcome preserve them at .225 and .247. All residual correlation matrices in these scenarios are positive definite. The chosen loadings are not estimated and no empirical plausibility threshold is implied. Complete sensitivity results are in the linked reproducibility repository. Figure S1 plots the calculated contrasts across the assumed shared-variance scenarios.
 
 **Figure S1.** *Sensitivity of the quality-minus-quantity contrast to an assumed equal-loading shared factor.*
 
 ![Hypothetical shared-variance sensitivity scenarios](../figures/reference/figure_S1_shared_factor.png)
 
-*Note.* Points are calculated scenarios from the frozen sensitivity table; connecting lines guide the eye. Open symbols on the zero line mark the calculated equality thresholds (14.67%, 18.02% and 17.75% for military men, civilian men and civilian women, respectively). The horizontal axis is assumed shared variance, not an estimate of actual method bias. No uncertainty intervals are implied. Source: replication archive, expected/contact_phase9/hypothetical_shared_factor.tsv.
+*Note.* Points are calculated scenarios from the frozen sensitivity table; connecting lines guide the eye. Open symbols on the zero line mark the calculated equality thresholds (14.67%, 18.02% and 17.75% for military men, civilian men and civilian women, respectively). The horizontal axis is assumed shared variance, not an estimate of actual method bias. No uncertainty intervals are implied. Source: reproducibility repository linked in the main manuscript.
+
+### Additional post-review robustness and measurement checks
+
+Figure S2 shows all 17 selected additive joint-regression specifications: archived, age-adjusted, response-time excluded, matched and adjusted demographic samples, WM11 omission/reversal where relevant, and the military listwise check. The new HC3 contrast intervals use the covariance of the two slopes (not their separate intervals); standardisation is within each analysis sample. All 32 previously reported slope-and-interval combinations reproduce. Civilian quality and direct contrasts exclude zero at the nominal level across the displayed specifications, but the military contrasts do not. This is not a formal specification curve, an exhaustive multiverse, or a familywise inference.
+
+**Figure S2.** *Joint quality coefficients and direct contrasts across selected additive specifications.*
+
+![Joint quality coefficients and direct contrasts across selected additive specifications.](../followup/figures/figure_S2_robustness.png)
+
+*Note.* Points and nominal 95% HC3 intervals use within-analysis-sample standardisation; numbers in parentheses are sample sizes. Specifications share participants and are not independent replications. The military time exclusion leaves the sample unchanged. Reversing WM11 is a scoring sensitivity, not a verified correction.
+
+Figure S3 displays the archived quality distributions in coarse score bins. The final category includes all scores from 6.5 through 7; exact maximum proportions are 3.2%, 3.5% and 5.9%, respectively.
+
+**Figure S3.** *Quality-score distributions in the three samples.*
+
+![Quality-score distributions in the three samples.](../followup/figures/figure_S3_quality_distribution.png)
+
+*Note.* Bars show percentages of each sample in labelled categories of unequal width, not probability density. The final category is highlighted. Negative skew and upper-end concentration do not demonstrate a severe ceiling effect.
+
+Figure S4 displays the corrected item–rest correlations for all archived attitude items. WM11 has a negative item–rest correlation only in the female archive; reversing its direction yields +.628. Item wording is still needed before treating harmonisation as definitive.
+
+**Figure S4.** *Corrected attitude item–rest correlations under archived scoring.*
+
+![Corrected attitude item–rest correlations under archived scoring.](../followup/figures/figure_S4_item_rest.png)
+
+*Note.* Correlations between each scored item and the sum of the remaining ten; sample-specific scoring as archived. Lines merely connect item numbers, which are not a continuous scale. Shading highlights WM11.
 
 ## S4. Detailed contextual evidence
 
@@ -270,6 +296,26 @@ The broader literature offers relevant but indirect context. Trottier et al. (20
 ## S5. Bhatnagar and Swamy and the targeted methodological update
 
 The complete visual transcription is provided in evidence/verification/bhatnagar_extract.tsv. Two recruited samples (101 and 99 male bank managers) contribute restricted-contact analyses, including both manager and clerk contact in Study 2. The caption of Table III in Bhatnagar and Swamy (1995) appears inconsistent with labels and surrounding narrative, and .20* conflicts with the narrative of nonsignificant extent associations in the restricted sample. Printed values and stars are preserved; no new tests of differences are possible without predictor covariances. The new general-contact publications were checked via public publisher/indexed abstracts or available text excerpts, not fully independently appraised; none is a direct gender-contact replication. Their findings qualify the framing, not the quantitative case study estimates.
+
+### S5.1. Retrospective analysis inventory
+
+Table S8 inventories the principal archived analytical families and the post-review additions. The repository also contains a file-by-file inventory of every frozen aggregate output table and its row count. Rows are not independent tests: some are repeated estimates, alternative scoring, algebraic identities, diagnostics or reproduction checks. This is an inventory of preserved analyses, not a complete log of every exploratory idea or specification ever attempted.
+
+**Table S8.** *Archived analytical families and multiplicity treatment.*
+
+| Family / purpose | Scope | Multiplicity / status |
+|---|---|---|
+| Case A reconstruction | 8 model variants per sample; paths, fit, residual covariance, indirect decompositions, rounding and equivalence | 20,000 Gaussian draws; 10,000 retained rounding perturbations; nominal/conditional, descriptive |
+| Case A exposure models | Bivariate, joint, contrasts and product terms; age variants, centering, attrition and skew diagnostics | Holm across 8 product-term tests per age specification; other intervals nominal |
+| Case B reproduction | 3 samples; printed descriptives/correlations/alpha; 40 civilian path/indirect estimates | Rounding checks; no inferential familywise claim |
+| Case B primary joint | 6 Q/V coefficients; age and gender variants, 5,000- and 20,000-draw standardised contrasts | Holm across 6 primary HC3 coefficients; other intervals nominal |
+| Case B mediation | 12 original-style specific indirect effects; 12 joint specific indirect effects; associated paths | 5,000 draws; retrospective model comparisons; nominal intervals |
+| Case B measurement | Item/range checks, reliability, parallel analysis, covariance models, scoring, influence, disattenuation | Exploratory; nominal fit tests; no global multiplicity control |
+| Case B specification checks | Response time, demographics, scoring; product-term and rank checks; shared-factor scenarios | Selected robustness diagnostics; nominal or deterministic |
+| Contextual evidence | 55 report records, 62 appraisal rows, 198 extracted estimates | Purposive; selected outcome-family Holm checks; no pooled/global test |
+| Post-review addendum | 28 listwise correlations; 17 additive specs with HC3 contrasts; coarse distribution bins and 12 shared-factor scenarios | Reproduction and retrospective diagnostic; nominal intervals, no new confirmatory family |
+
+*Note.* The inventory preserves the distinction between historical and post-review results. Counts describe selected families, not a global count of hypothesis tests. No analysis was prospectively registered; no retrospective global correction is claimed.
 
 ## S6. Full bibliography
 
