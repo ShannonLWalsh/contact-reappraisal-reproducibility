@@ -142,7 +142,7 @@ See the [results map](docs/RESULTS_MAP.md) to identify a specific result without
 
 These analyses are retrospective and illustrative. The Taschler Gaussian-resampling intervals depend on a working distribution incompatible with observed outcome moments; structural fit is not evidence of causal ordering. Nicol's observed-score results are subject to cross-sectional confounding, shared evaluation, scoring uncertainty and limitations of measurement comparability. Shared-factor sensitivity is hypothetical. The contextual literature collection is non-exhaustive and no pooled effect is claimed. Original study design and data limitations remain.
 
-OpenAI ChatGPT was used extensively to assist in literature discovery, evidence extraction, analysis and code, interpretation, drafting and simulated critical review. The human author directed the project, acquired sources and datasets, sought external assessments, and executed external computational verification. Independent human claim-by-claim verification has not been comprehensively established. No formal journal peer review or original author endorsement is implied.
+AI was used extensively to assist in literature discovery, evidence extraction, analysis and code, interpretation, drafting and simulated critical review. The human author directed the project, acquired sources and datasets, verified statistics, sought external assessments, and executed external computational verification. Independent human claim-by-claim verification has not been comprehensively established. No formal journal peer review or original author endorsement is implied.
 
 ## Citation, versioning and rights
 
